@@ -18,4 +18,4 @@ Solucion
 1. Para este punto se creo una nueva clase llamada ClaculateThread que extiende el thread y se hace cargo del calculo de una rango especifico. ademas se dejo un parametor n que controla la cantidad de hilos ya que esta es necesaria para el calculo de los rangos de cada hilo, ademas de esto existe una condicion de que si hay mas hilos que numeros a calcular el numero de hilos sea igual a este numero debido a que quedo con hilos haciendo nada y daña el sistema.
 2. En este solo se necesito de cambiar la variable n a un parametro, mantiniendo la restriccion de cantidad. Se adjunta una imagen del proceso funcionando.
 ![img](/img/corre.png)
-3. 
+3. Para esto la idea seria tener un ojeto syncronizado que sea el que se encargue de la pausa y reinicio de los hilos y dentro de main tener la impresion de lo actual ignorando los espacios con null y asi pueda imprimir el proceso actual, esto no se realizo debido a que no funciono y deje los otros puntos funcionando

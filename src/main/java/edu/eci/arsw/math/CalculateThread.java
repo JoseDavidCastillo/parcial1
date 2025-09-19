@@ -1,6 +1,7 @@
 package edu.eci.arsw.math;
 
 public class CalculateThread extends Thread{
+
     private static int DigitsPerSum = 8;
     private static double Epsilon = 1e-17;
     private int start;

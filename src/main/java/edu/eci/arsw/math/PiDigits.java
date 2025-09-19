@@ -37,7 +37,7 @@ public class PiDigits {
         ArrayList<CalculateThread> list = new ArrayList<>();
         for (int i = 0; i<n ;i++){
             if (i-n!=1){
-                CalculateThread calculateThread = new CalculateThread(i*range,range);
+                CalculateThread calculateThread = new CalculateThread(start + i*range,range);
                 list.add(calculateThread);
                 calculateThread.start();
             }
