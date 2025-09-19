@@ -13,3 +13,7 @@ Para este ejercicio se quiere calcular, en el menor tiempo posible, y en una sol
 1. Cree una clase de tipo Thread que represente el ciclo de vida de un hilo que calcule una parte de los dígitos requeridos.
 2. Haga que la función PiDigits.getDigits() reciba como parámetro adicional un valor N, correspondiente al número de hilos entre los que se va a paralelizar la solución. Haga que dicha función espere hasta que los N hilos terminen de resolver el problema para combinar las respuestas y entonces retornar el resultado. Para esto, puede utilizar el método Join() del API de concurrencia de Java.
 3. Ajuste la implementación para que cada 5 segundos los hilos se detengan e impriman el número de digitos que han procesado y una vez se presione la tecla enter que los hilos continúen su proceso.
+
+Solucion
+1. Para este punto se creo una nueva clase llamada ClaculateThread que extiende el thread y se hace cargo del calculo de una rango especifico. ademas se dejo un parametor n que controla la cantidad de hilos ya que esta es necesaria para el calculo de los rangos de cada hilo, ademas de esto existe una condicion de que si hay mas hilos que numeros a calcular el numero de hilos sea igual a este numero debido a que quedo con hilos haciendo nada y daña el sistema.
+2. En este solo se necesito de cambiar la variable n a un parametro, mantiniendo la restriccion de cantidad.
