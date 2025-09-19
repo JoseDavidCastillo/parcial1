@@ -16,7 +16,7 @@ public class Main {
     public static void main(String a[]) throws InterruptedException {
         System.out.println(bytesToHex(PiDigits.getDigits(0, 10, 100)));
         System.out.println(bytesToHex(PiDigits.getDigits(0, 100, 100)));
-        System.out.println(bytesToHex(PiDigits.getDigits(1, 1000000, 100)));
+//        System.out.println(bytesToHex(PiDigits.getDigits(1, 1000000, 100)));
 
 
     }
