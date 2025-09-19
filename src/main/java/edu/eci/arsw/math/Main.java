@@ -16,7 +16,7 @@ public class Main {
 
     public static void main(String a[]){
         System.out.println(bytesToHex(PiDigits.getDigits(0, 10, 100)));
-        System.out.println(bytesToHex(PiDigits.getDigits(1  , 100, 200)));
+        System.out.println(bytesToHex(PiDigits.getDigits(15  , 1001, 200)));
 //        System.out.println(bytesToHex(PiDigits.getDigits(1, 1000000, 200)));
 
     }

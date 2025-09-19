@@ -30,19 +30,18 @@ public class PiDigits {
         }
 
         int range = count/n;
-        int lastRange = 0;
-        lastRange = count%n;
+        int lastRange = count%n;
 
 
         ArrayList<CalculateThread> list = new ArrayList<>();
         for (int i = 0; i<n ;i++){
-            if (i-n!=1){
+            if (i+1<n){
                 CalculateThread calculateThread = new CalculateThread(start + i*range,range);
                 list.add(calculateThread);
                 calculateThread.start();
             }
             else {
-                CalculateThread calculateThread = new CalculateThread(i*range,range+lastRange);
+                CalculateThread calculateThread = new CalculateThread(start + i*range,range+lastRange);
                 list.add(calculateThread);
                 calculateThread.start();
             }
